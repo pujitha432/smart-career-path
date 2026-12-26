@@ -1,0 +1,5 @@
+import mongoose from 'mongoose';
+const schema=new mongoose.Schema({id:{type:String,required:true,unique:true,index:true},title:{type:String,required:true,index:true},description:{type:String,required:true},category:{type:String,required:true,index:true},domain:{type:String,index:true},assessmentDomain:{type:String,index:true},trackId:{type:String,index:true},difficulty:{type:String,required:true,index:true},duration:{type:String,required:true},durationHours:Number,skills:{type:[String],default:[]},careers:{type:[String],default:[]},roleTitles:{type:[String],default:[]},keywords:{type:[String],default:[]},outcomes:{type:[String],default:[]},catalogOrder:Number,catalogVersion:{type:String,index:true},sample:{type:Boolean,default:true},status:{type:String,default:'sample content'}},{timestamps:true});
+schema.index({catalogVersion:1,domain:1,difficulty:1,title:1});
+schema.index({skills:1});schema.index({keywords:1});schema.index({careers:1});schema.index({roleTitles:1});
+schema.set('toJSON',{transform(_doc,ret){delete ret._id;delete ret.__v;return ret;}});export default mongoose.model('Course',schema);

@@ -1,0 +1,3 @@
+import mongoose from 'mongoose';
+const schema=new mongoose.Schema({id:{type:String,required:true,unique:true,index:true},category:{type:String,required:true,index:true},domain:{type:String,default:'general',index:true},prompt:{type:String,required:true},options:{type:[String],validate:v=>v.length===4},correctIndex:{type:Number,min:0,max:3},explanation:{type:String,default:''},skill:{type:String,default:''},traits:{type:[String],validate:v=>v.length===4}},{timestamps:true});
+schema.set('toJSON',{transform(_doc,ret){delete ret._id;delete ret.__v;delete ret.traits;delete ret.correctIndex;delete ret.explanation;return ret;}});export default mongoose.model('Question',schema);

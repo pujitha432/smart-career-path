@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+ <defs><linearGradient id="ring" x1="86" y1="34" x2="238" y2="190" gradientUnits="userSpaceOnUse"><stop stop-color="#9B83FF"/><stop offset="1" stop-color="#4C31C6"/></linearGradient><linearGradient id="arrow" x1="155" y1="47" x2="239" y2="18" gradientUnits="userSpaceOnUse"><stop stop-color="#DA4D6A"/><stop offset="1" stop-color="#F27B8B"/></linearGradient></defs>
+ <!-- books -->
+ <path d="M57 189h157q13 0 13 12v15H70q-13 0-13-13v-14Z" fill="#5037C9"/><path d="M70 195h142" stroke="#9C8BFF" stroke-width="3"/><path d="M71 216h151q12 0 12 11v8H84q-13 0-13-12v-7Z" fill="#F6F4FF" stroke="#D8D4EA" stroke-width="2"/><path d="M85 223h133" stroke="#D2CDE6" stroke-width="3"/>
+ <!-- concentric target -->
+ <circle cx="150" cy="111" r="81" fill="url(#ring)"/><circle cx="150" cy="111" r="62" fill="#F7F4FF"/><circle cx="150" cy="111" r="45" fill="url(#ring)"/><circle cx="150" cy="111" r="27" fill="#F8F6FF"/><circle cx="150" cy="111" r="11" fill="#6A4FE2"/><circle cx="150" cy="111" r="4" fill="#3824A4"/>
+ <!-- arrow through target -->
+ <path d="m150 111 91-81" stroke="#A63755" stroke-width="8" stroke-linecap="round"/><path d="m238 20 21-8-5 23-16-15Z" fill="url(#arrow)"/><path d="m151 110-13-15 15 5 12-13-3 17 14 10-18-1-7 16v-19Z" fill="#E65368"/>
+ <!-- leaves and pot -->
+ <path d="M299 157c-2-24-1-54 9-79" stroke="#438E61" stroke-width="5" stroke-linecap="round"/><path d="M304 115c-20 1-30-13-30-30 19 1 31 11 30 30Z" fill="#53B879"/><path d="M306 98c1-24 13-37 31-40 2 20-8 34-31 40Z" fill="#66C783"/><path d="M303 138c-19-2-29-14-29-30 18 0 28 11 29 30Z" fill="#49A96D"/><path d="M308 129c6-20 19-29 35-27-3 18-15 27-35 27Z" fill="#43A568"/><path d="m284 157 39 0-5 50q-1 9-10 9h-11q-9 0-10-9l-3-50Z" fill="#F7F4FF" stroke="#D8D4EA" stroke-width="2"/><path d="m285 165 37 0" stroke="#E4E0F0" stroke-width="3"/>
+</svg>

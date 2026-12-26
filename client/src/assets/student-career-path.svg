@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Career roadmap displayed on a laptop</title>
+  <desc id="desc">An open laptop displays four connected milestones: Learn Skills, Complete Courses, Build Projects, and Career Ready. A code panel, skill cards, progress chart, and achievement badge surround it.</desc>
+  <defs>
+    <linearGradient id="scene" x1="69" y1="37" x2="687" y2="520" gradientUnits="userSpaceOnUse"><stop stop-color="#FBFAFF"/><stop offset="1" stop-color="#ECEEFF"/></linearGradient>
+    <linearGradient id="case" x1="185" y1="74" x2="602" y2="373" gradientUnits="userSpaceOnUse"><stop stop-color="#35446F"/><stop offset="1" stop-color="#172442"/></linearGradient>
+    <linearGradient id="base" x1="130" y1="376" x2="642" y2="434" gradientUnits="userSpaceOnUse"><stop stop-color="#8B7BE8"/><stop offset="1" stop-color="#5545C4"/></linearGradient>
+    <filter id="shadow" x="93" y="344" width="590" height="144" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect x="28" y="27" width="704" height="506" rx="38" fill="url(#scene)"/>
+  <ellipse cx="386" cy="435" rx="252" ry="30" fill="#414A91" opacity=".13" filter="url(#shadow)"/>
+
+  <!-- Code panel -->
+  <g class="float-code">
+    <rect x="48" y="93" width="128" height="103" rx="16" fill="#fff" stroke="#E3E4F2" stroke-width="2"/>
+    <circle cx="64" cy="109" r="3" fill="#F09C91"/><circle cx="75" cy="109" r="3" fill="#EDC36A"/><circle cx="86" cy="109" r="3" fill="#67BA9C"/>
+    <text x="64" y="152" fill="#6252D0" font-family="Arial,sans-serif" font-size="27" font-weight="700">&lt;/&gt;</text>
+    <path d="M65 166h63M65 178h43" stroke="#B9B5DB" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Skills panel -->
+  <g class="float-skills">
+    <rect x="42" y="263" width="138" height="100" rx="16" fill="#fff" stroke="#E3E4F2" stroke-width="2"/>
+    <text x="54" y="286" fill="#3E4260" font-family="Arial,sans-serif" font-size="8.5" font-weight="700" letter-spacing=".3">SKILLS IN PROGRESS</text>
+    <rect x="58" y="300" width="105" height="21" rx="7" fill="#F0EEFF"/><text x="66" y="315" fill="#5E50C6" font-family="Arial,sans-serif" font-size="10" font-weight="600">Programming</text>
+    <rect x="58" y="329" width="105" height="21" rx="7" fill="#E9F6F2"/><text x="66" y="344" fill="#358B73" font-family="Arial,sans-serif" font-size="10" font-weight="600">Problem solving</text>
+  </g>
+  <!-- Progress chart -->
+  <g class="float-chart">
+    <rect x="606" y="91" width="124" height="115" rx="16" fill="#fff" stroke="#E3E4F2" stroke-width="2"/>
+    <text x="621" y="113" fill="#3E4260" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing=".5">PROGRESS</text>
+    <path d="M622 183v-18h16v18M647 183v-34h16v34M672 183v-48h16v48M697 183v-61h16v61" fill="#8878E8"/>
+    <path d="m622 153 23-13 23 5 24-22 24-8" stroke="#38A681" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m708 114 8 1-4 7" stroke="#38A681" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Achievement -->
+  <g class="float-award">
+    <circle cx="654" cy="295" r="31" fill="#fff" stroke="#E3E4F2" stroke-width="2"/>
+    <path d="m654 274 6 13 14 2-10 9 3 14-13-7-12 7 2-14-10-9 14-2 6-13Z" fill="#E7B653"/>
+    <circle cx="654" cy="295" r="7" fill="#F8E6A9"/>
+  </g>
+
+  <!-- Open laptop screen and frame -->
+  <rect x="185" y="65" width="420" height="316" rx="22" fill="url(#case)"/>
+  <rect x="198" y="78" width="394" height="287" rx="14" fill="#fff"/>
+  <circle cx="395" cy="71" r="2.5" fill="#AAB5D3"/>
+  <!-- Screen header -->
+  <rect x="198" y="78" width="394" height="47" rx="14" fill="#F8F7FF"/>
+  <path d="M198 111v2a12 12 0 0 0 12 12h370a12 12 0 0 0 12-12v-2" fill="#F8F7FF"/>
+  <rect x="214" y="91" width="22" height="22" rx="7" fill="#EDEAFF"/>
+  <path d="M220 102h10m-5-5v10" stroke="#6252D0" stroke-width="2" stroke-linecap="round"/>
+  <text x="244" y="102" fill="#262C47" font-family="Arial,sans-serif" font-size="12" font-weight="700">YOUR CAREER ROADMAP</text>
+  <text x="244" y="116" fill="#85869C" font-family="Arial,sans-serif" font-size="8.5">A clear path from learning to career ready</text>
+  <rect x="520" y="91" width="56" height="22" rx="11" fill="#EAF7F1"/>
+  <text x="532" y="106" fill="#358B73" font-family="Arial,sans-serif" font-size="10" font-weight="700">72%</text>
+  <!-- Overall progress -->
+  <text x="216" y="145" fill="#62647A" font-family="Arial,sans-serif" font-size="9.5" font-weight="600">PATH PROGRESS</text>
+  <text x="554" y="145" fill="#5F50C9" font-family="Arial,sans-serif" font-size="9.5" font-weight="700">3 OF 4</text>
+  <rect x="216" y="152" width="360" height="6" rx="3" fill="#ECEBF4"/>
+  <rect class="progress-fill" x="216" y="152" width="260" height="6" rx="3" fill="#6858D6"/>
+
+  <!-- Connected career milestones -->
+  <path d="M231 186v152" stroke="#D6D2F1" stroke-width="3" stroke-linecap="round"/>
+  <g class="milestone milestone-one">
+    <rect x="216" y="168" width="360" height="39" rx="10" fill="#F4F2FF" stroke="#E4E0FA"/>
+    <circle cx="231" cy="187.5" r="10" fill="#6655D0"/><path d="m227 188 3 3 5-6" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="250" y="192" fill="#2E3450" font-family="Arial,sans-serif" font-size="12" font-weight="700">Learn Skills</text>
+    <text x="518" y="192" fill="#6655D0" font-family="Arial,sans-serif" font-size="9" font-weight="700">DONE</text>
+  </g>
+  <g class="milestone milestone-two">
+    <rect x="216" y="213" width="360" height="39" rx="10" fill="#F4F2FF" stroke="#E4E0FA"/>
+    <circle cx="231" cy="232.5" r="10" fill="#6655D0"/><path d="m227 233 3 3 5-6" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="250" y="237" fill="#2E3450" font-family="Arial,sans-serif" font-size="12" font-weight="700">Complete Courses</text>
+    <text x="518" y="237" fill="#6655D0" font-family="Arial,sans-serif" font-size="9" font-weight="700">DONE</text>
+  </g>
+  <g class="milestone milestone-three">
+    <rect x="216" y="258" width="360" height="39" rx="10" fill="#F4F2FF" stroke="#E4E0FA"/>
+    <circle cx="231" cy="277.5" r="10" fill="#6655D0"/><path d="m227 278 3 3 5-6" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="250" y="282" fill="#2E3450" font-family="Arial,sans-serif" font-size="12" font-weight="700">Build Projects</text>
+    <text x="518" y="282" fill="#6655D0" font-family="Arial,sans-serif" font-size="9" font-weight="700">DONE</text>
+  </g>
+  <g class="milestone milestone-four">
+    <rect x="216" y="303" width="360" height="39" rx="10" fill="#F8FAFF" stroke="#DCE4F8"/>
+    <circle cx="231" cy="322.5" r="10" fill="#4779D5"/><path d="M231 317v6l4 2" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="250" y="327" fill="#2E3450" font-family="Arial,sans-serif" font-size="12" font-weight="700">Career Ready</text>
+    <text x="509" y="327" fill="#4779D5" font-family="Arial,sans-serif" font-size="9" font-weight="700">NEXT STEP</text>
+  </g>
+  <!-- Laptop keyboard and base -->
+  <path d="M166 378h457l52 39H113l53-39Z" fill="url(#base)"/>
+  <path d="M229 384h332l34 25H194l35-25Z" fill="#C9C5F4" opacity=".92"/>
+  <g stroke="#7770BF" stroke-width="2.2" stroke-linecap="round" opacity=".75">
+    <path d="m235 389 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0"/>
+    <path d="m224 396 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0m10 0 7 0"/>
+    <path d="M277 403h111m16 0h55m14 0h54"/>
+  </g>
+  <path d="M113 417h562l-20 12H133l-20-12Z" fill="#594BC0"/>
+
+  <style>
+    .float-code{transform-origin:112px 145px;animation:float 5s ease-in-out infinite}
+    .float-skills{transform-origin:110px 312px;animation:float 5.7s ease-in-out infinite -1.7s}
+    .float-chart{transform-origin:656px 150px;animation:float 5.2s ease-in-out infinite -.8s}
+    .float-award{transform-origin:654px 295px;animation:float 4.8s ease-in-out infinite -2.4s}
+    .milestone-four{animation:focus-step 2.8s ease-in-out infinite}
+    .progress-fill{transform-box:fill-box;transform-origin:left center;animation:progress 4s ease-in-out infinite alternate}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    @keyframes focus-step{0%,100%{opacity:1}50%{opacity:.78}}
+    @keyframes progress{0%{transform:scaleX(.9)}100%{transform:scaleX(1)}}
+    @media(prefers-reduced-motion:reduce){.float-code,.float-skills,.float-chart,.float-award,.milestone-four,.progress-fill{animation:none}}
+  </style>
+</svg>
