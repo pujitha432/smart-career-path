@@ -1,1 +1,1 @@
-{"name":"smart-career-path","version":"1.0.0","private":true,"scripts":{"dev":"node scripts/dev.mjs","build":"npm run build --prefix client","seed":"npm run seed --prefix server","test":"npm test --prefix server"},"devDependencies":{"concurrently":"^9.1.2"}}
+{"name":"smart-career-path","version":"1.0.0","private":true,"scripts":{"dev":"node scripts/dev.mjs","build":"npm run build --prefix client","seed":"npm run seed --prefix server","test":"npm test --prefix server"},"devDependencies":{"concurrently":"^9.1.2"},"dependencies":{"dotenv":"^18.0.10"}}
